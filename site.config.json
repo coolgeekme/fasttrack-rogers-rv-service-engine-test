@@ -1,0 +1,12 @@
+{
+  "businessName": "Rogers RV Service Engine Test",
+  "phone": "(623) 842-2810",
+  "services": [
+    "RV Repair",
+    "Solar Install"
+  ],
+  "tagline": "Professional Service You Can Trust",
+  "primaryColor": "#2563eb",
+  "city": "Peoria",
+  "state": "AZ"
+}
